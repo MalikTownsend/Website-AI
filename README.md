@@ -1,2 +1,2 @@
 # Website-AI
-AI Stock tracked
+AI Stock tracker
